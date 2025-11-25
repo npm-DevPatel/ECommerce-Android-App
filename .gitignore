@@ -1,0 +1,25 @@
+# Standard Android Studio/IntelliJ ignores
+.idea/
+.gradle/
+build/
+*/build/
+
+# Local configuration
+local.properties
+.DS_Store
+
+# Debugging and log files
+captures/
+.externalNativeBuild/
+.cxx/
+crashlytics-build.properties
+fabric.properties
+
+# Secrets (Crucial: Your Firebase config and Keystore)
+*.jks
+*.keystore
+google-services.json # <-- IMPORTANT: This contains your Firebase API keys!
+
+# AVD files
+*.iml
+/app/libs/
